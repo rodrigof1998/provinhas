@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Provinhas</title>
+  <meta name="description" content="Registo partilhado da introdução alimentar do bebé.">
+  <meta name="theme-color" content="#FFF8F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1714" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Provinhas">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="title-row">
+        <h1 id="title">Provinhas</h1>
+        <button id="sync-badge" class="sync-badge off" data-action="sync-badge"></button>
+      </div>
+      <p id="subtitle" class="sub"></p>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <button class="fab" id="fab" data-action="new-log" aria-label="Registar refeição">+</button>
+
+  <nav class="tabbar" aria-label="Secções">
+    <button data-tab="inicio"><span aria-hidden="true">🏠</span>Início</button>
+    <button data-tab="alimentos"><span aria-hidden="true">🥕</span>Alimentos</button>
+    <button data-tab="plano"><span aria-hidden="true">📅</span>Plano</button>
+    <button data-tab="sync"><span aria-hidden="true">☁️</span>Sincronizar</button>
+  </nav>
+
+  <div id="sheet-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
